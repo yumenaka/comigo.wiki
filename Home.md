@@ -17,12 +17,11 @@ DONE：
 - [x] 插件：webp转换与传输（[下载地址](https://github.com/webp-sh/webp_server_go/releases/latest)）
 - [x] 端口占用检测
 - [x] webp参数设定
+- [x] 功能演示gif
+- [x] 代码开源
 
 TODO：
-
-- [ ] 功能演示gif
-- [ ] 代码开源
-- [ ] 多文件支持与切换
+- [ ] 多文件切换
 - [ ] 本地配置文件
 - [ ] 读取系统变量
 - [ ] 优化打开速度，压缩包后台解压
