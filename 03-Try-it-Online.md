@@ -1,14 +1,9 @@
 # 03 在线体验与 PWA
 
-在线阅读器地址：
-
-```text
-https://comigo.xyz/reader
-```
+[https://comigo.xyz/reader](https://comigo.xyz/reader)
 
 这个页面适合在不安装 ComiGo 的情况下体验阅读器，也适合临时打开一个本地压缩包。
-
-TODO: 补充在线阅读器文件选择界面截图。
+![ComiGo在线版](https://www.yumenaka.net/wp-content/uploads/2026/04/001.webp)
 
 ## 在线阅读器会上传文件吗
 
@@ -33,7 +28,7 @@ Chrome、Edge 等 Chromium 浏览器可以把在线阅读器安装为 PWA，放�
 
 大致步骤：
 
-1. 打开 `https://comigo.xyz/reader`。
+1. 打开 [https://comigo.xyz/reader](https://comigo.xyz/reader)。
 2. 在浏览器菜单中选择安装、添加到主屏幕或安装应用。
 3. 下次从桌面或主屏幕图标启动。
 
@@ -43,7 +38,7 @@ Chrome、Edge 等 Chromium 浏览器可以把在线阅读器安装为 PWA，放�
 
 如果浏览器已经缓存了 PWA，在线阅读器可以在部分离线场景下继续打开。开发版或手动构建版本如果遇到 WASM 加载错误，通常需要重新构建前端 WASM 资源，或者清理浏览器缓存后重新打开。
 
-普通用户建议优先使用 release 版本或线上 `https://comigo.xyz/reader`。
+普通用户建议优先使用 release 版本或线上 [https://comigo.xyz/reader](https://comigo.xyz/reader)。
 
 ## 和服务器版的区别
 
