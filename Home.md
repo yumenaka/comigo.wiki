@@ -20,6 +20,7 @@ ComiGo 是一个面向漫画、图片集和压缩包的本地阅读器。它把�
 | 管理书库、阅读模式、历史和书签 | [08 阅读与书库管理](08-Reading-and-Library) |
 | 手机访问、账号密码、反向代理、Tailscale | [09 远程访问与安全](09-Remote-and-Security) |
 | 遇到打不开、乱码、反代路径、WASM 等问题 | [10 常见问题](10-FAQ) |
+| 查看各版本更新内容 | [中文更新日志](11-Changelog-ZH) / [日本語更新履歴](12-Changelog-JA) / [English Changelog](13-Changelog-EN) |
 
 ## 最短使用路径
 
