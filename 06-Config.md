@@ -86,12 +86,15 @@ ReadOnlyMode = false
 ```toml
 StoreUrls = [
   "/data/books",
+  "https://user:password@host/comigo",
   "smb://workgroup;user:password@server/share/books",
   "sftp://user:password@host/path",
   "webdav://host/path",
   "s3://endpoint/bucket/prefix"
 ]
 ```
+
+`http://` 或 `https://` 地址表示另一个 ComiGo 服务主页，支持账号密码和 base path。
 
 新手建议先用本地路径确认功能正常，再添加远程书库。远程协议会受到网络、权限和服务器配置影响，排查成本比本地目录更高。
 
@@ -108,4 +111,3 @@ comi --zip-encode gbk /path/to/books
 ```bash
 comi --zip-encode shiftjis /path/to/books
 ```
-

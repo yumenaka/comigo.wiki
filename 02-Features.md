@@ -87,6 +87,8 @@ https://host/path
 s3://endpoint/bucket/prefix
 ```
 
+其中 `http(s)` 指向另一个 ComiGo 服务主页，例如 `https://comigo.xyz/` 或带 base path 的地址。
+
 新手建议先用本地目录跑通，再尝试远程书库。
 
 ## 插件
